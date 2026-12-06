@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif-brand: 'Playfair Display', 'Amiri', Georgia, serif;
+    --font-arabic-sans: 'Cairo', system-ui, -apple-system, sans-serif;
+    --font-arabic-editorial: 'Amiri', Georgia, serif;
+  }
+
+  body {
+    font-family: var(--font-arabic-sans);
+    background-color: #1c120c;
+    color: #2c1d13;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+.font-brand-serif {
+  font-family: var(--font-serif-brand);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic-sans);
+}
+
+.font-arabic-serif {
+  font-family: var(--font-arabic-editorial);
+}
+
+/* Hide scrollbars inside simulated mobile viewports while preserving smooth scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle gold metallic shimmer gradient for verified Damietta seals */
+.gold-metallic-badge {
+  background: linear-gradient(135deg, #d8b263 0%, #f1d99a 45%, #b88b3a 100%);
+}
+
+.wood-brass-cta {
+  background: linear-gradient(135deg, #2d1b11 0%, #442818 55%, #5c3720 100%);
+  box-shadow: 0 8px 20px -6px rgba(45, 27, 17, 0.55), inset 0 1px 0 rgba(216, 178, 99, 0.45);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Damietta Furniture",
+  "description": "Luxury Egyptian furniture marketplace showcasing handcrafted Damietta bedrooms, salons, dining suites, and verified showrooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
